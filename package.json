@@ -1,0 +1,14 @@
+{
+  "name": "login-signup-dashboard-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "http-server app -p 8080 -c-1",
+    "open": "cypress open",
+    "test": "start-server-and-test start http://localhost:8080/login/login.html \"cypress run\""
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "http-server": "^14.1.1",
+    "start-server-and-test": "^2.0.3"
+  }
+}
